@@ -1,0 +1,12 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Results (the runs create output/ again)
+output/
+
+# Editor settings and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

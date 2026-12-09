@@ -1,0 +1,151 @@
+{
+  "_note": "Parameters of the paper campaigns (Table 3). Every profile uses the same frozen kernel and q<=300, window 10 s, care 2 s, two retry tiers, PO pool <=4 functions / 0.05 s, acceptance by LUT count only. \"choices\" lists the values the campaign used; run.py and main_code/JCOR.py can override region, po, max_leaves, max_roots, budget, seeds, window_seconds and memory_gib.",
+  "c300": {
+    "description": "C300: one fixed configuration JCOR-L11 on ABC, 2025 and 2026 starts; 300 s, 24 seeds (Tables 4 and 5; with the four M6 variants of main_code/ablation.py, the whole-network runs of Table 9(b)).",
+    "region": "flc",
+    "po": true,
+    "max_leaves": 11,
+    "max_roots": 32,
+    "budget": 300,
+    "seeds": 24,
+    "window_seconds": 10,
+    "memory_gib": 6,
+    "window_solver": "subprocess",
+    "trace_commits": false,
+    "observe_mffw": false,
+    "cec": {
+      "mode": "partitioned",
+      "seconds": 600,
+      "total_seconds": 1200,
+      "fallback": true,
+      "unknown_retry_seconds": []
+    },
+    "choices": {
+      "region": [
+        "flc",
+        "mffw"
+      ],
+      "po": [
+        true,
+        false
+      ],
+      "max_leaves": [
+        11,
+        16
+      ]
+    }
+  },
+  "h1800": {
+    "description": "H1800: region (MFFW, FLC) x PO (off, on) x leaf cap (11, 16) on 2023 and 2026 starts; 1800 s, 24 seeds (Tables 5, 7, 8 and 10). Commit evidence is recorded.",
+    "region": "flc",
+    "po": true,
+    "max_leaves": 11,
+    "max_roots": 32,
+    "budget": 1800,
+    "seeds": 24,
+    "window_seconds": 10,
+    "memory_gib": 6,
+    "window_solver": "subprocess",
+    "trace_commits": true,
+    "observe_mffw": true,
+    "cec": {
+      "mode": "partitioned",
+      "seconds": 600,
+      "total_seconds": null,
+      "fallback": false,
+      "unknown_retry_seconds": [
+        7200
+      ]
+    },
+    "choices": {
+      "region": [
+        "flc",
+        "mffw"
+      ],
+      "po": [
+        true,
+        false
+      ],
+      "max_leaves": [
+        11,
+        16
+      ]
+    }
+  },
+  "f90": {
+    "description": "F90: short-budget region x PO on ABC and 2026 starts; leaf cap 16, 90 s, 24 seeds (Sections VI-E and VI-F). The F90 driver solved windows in-process with a SIGALRM wall limit.",
+    "region": "flc",
+    "po": true,
+    "max_leaves": 16,
+    "max_roots": 32,
+    "budget": 90,
+    "seeds": 24,
+    "window_seconds": 10,
+    "memory_gib": 6,
+    "window_solver": "inprocess",
+    "trace_commits": false,
+    "observe_mffw": false,
+    "cec": {
+      "mode": "partitioned",
+      "seconds": 600,
+      "total_seconds": 1200,
+      "fallback": true,
+      "unknown_retry_seconds": []
+    },
+    "choices": {
+      "region": [
+        "flc",
+        "mffw"
+      ],
+      "po": [
+        true,
+        false
+      ],
+      "max_leaves": [
+        16
+      ]
+    }
+  },
+  "r1000": {
+    "description": "Continuation of an incumbent netlist (cumulative results, Table 6); one seed, 1000 s, FLC, leaf cap 11/14/16, root cap 32/300, PO off/on. Pass the incumbent BLIF as the source.",
+    "region": "flc",
+    "po": true,
+    "max_leaves": 16,
+    "max_roots": 32,
+    "budget": 1000,
+    "seeds": 1,
+    "window_seconds": 10,
+    "memory_gib": 4,
+    "window_solver": "subprocess",
+    "trace_commits": false,
+    "observe_mffw": false,
+    "cec": {
+      "mode": "partitioned",
+      "seconds": 600,
+      "total_seconds": null,
+      "fallback": false,
+      "unknown_retry_seconds": [],
+      "seconds_by_benchmark": {
+        "hyp": 3600
+      }
+    },
+    "choices": {
+      "region": [
+        "flc"
+      ],
+      "po": [
+        true,
+        false
+      ],
+      "max_leaves": [
+        11,
+        14,
+        16
+      ],
+      "max_roots": [
+        32,
+        300
+      ]
+    }
+  }
+}

@@ -1,0 +1,646 @@
+{
+ "note": "Normalized starting networks read by the optimizer in the paper campaigns; SHA-256 values in SHA256SUMS. abc: ABC (yosys-abc of Yosys 0.33) \"strash; dc2; if -K 6\" on the original EPFL netlist, then normalized. best2023: EPFL best results release v2023.1 (commit 7770275). best2025/best2026: EPFL best-known size results as downloaded in 2025/2026 (upstream release not recorded locally). C300 used abc/best2025/best2026, H1800 best2023/best2026, F90 abc/best2026.",
+ "license": "EPFL combinational benchmark suite, MIT License (LICENSE_EPFL).",
+ "files": [
+  {
+   "start": "abc",
+   "benchmark": "adder",
+   "file": "abc/adder.blif",
+   "sha256": "da02ce055ee420a5c8245ce97e8994a39d5f255ef8372f4cf0e64b816c8347be",
+   "luts": 254,
+   "depth": 51,
+   "origin": "ABC strash; dc2; if -K 6 on the original EPFL netlist, then normalized",
+   "upstream_file_sha256": "3e88eb90b20622d0e4470136b5f82e4b2628689fb5e4c41c71f3294dd71a935e"
+  },
+  {
+   "start": "abc",
+   "benchmark": "arbiter",
+   "file": "abc/arbiter.blif",
+   "sha256": "fdcfcdaf7b176c6c2fbe8b5016fdb9003eb47e970d69f3dbe3b112c6afdd84a0",
+   "luts": 2719,
+   "depth": 18,
+   "origin": "ABC strash; dc2; if -K 6 on the original EPFL netlist, then normalized",
+   "upstream_file_sha256": "97fd17921560dea908db252eb37933286b9839519e9d01892162590693b36d50"
+  },
+  {
+   "start": "abc",
+   "benchmark": "bar",
+   "file": "abc/bar.blif",
+   "sha256": "bde39e5b53d2b29b544ca25ab78e303683bcbf0c271b2058cbc782a3c8dfff23",
+   "luts": 512,
+   "depth": 4,
+   "origin": "ABC strash; dc2; if -K 6 on the original EPFL netlist, then normalized",
+   "upstream_file_sha256": "bde39e5b53d2b29b544ca25ab78e303683bcbf0c271b2058cbc782a3c8dfff23"
+  },
+  {
+   "start": "abc",
+   "benchmark": "div",
+   "file": "abc/div.blif",
+   "sha256": "da320b6b74497cea44192781ddeba307b56547b178df27a4ce6139266f5961d5",
+   "luts": 9914,
+   "depth": 864,
+   "origin": "ABC strash; dc2; if -K 6 on the original EPFL netlist, then normalized",
+   "upstream_file_sha256": "da320b6b74497cea44192781ddeba307b56547b178df27a4ce6139266f5961d5"
+  },
+  {
+   "start": "abc",
+   "benchmark": "hyp",
+   "file": "abc/hyp.blif",
+   "sha256": "f93e5dc3e210a4acef611183ca87617ffa4ca78c1bf3f38c3f7e45726292d844",
+   "luts": 44558,
+   "depth": 4215,
+   "origin": "ABC strash; dc2; if -K 6 on the original EPFL netlist, then normalized",
+   "upstream_file_sha256": "f93e5dc3e210a4acef611183ca87617ffa4ca78c1bf3f38c3f7e45726292d844"
+  },
+  {
+   "start": "abc",
+   "benchmark": "i2c",
+   "file": "abc/i2c.blif",
+   "sha256": "64f9ff022e5024f0caa9cb36767aa58706cdecec68db997909c05529b65d3ae8",
+   "luts": 324,
+   "depth": 4,
+   "origin": "ABC strash; dc2; if -K 6 on the original EPFL netlist, then normalized",
+   "upstream_file_sha256": "64f9ff022e5024f0caa9cb36767aa58706cdecec68db997909c05529b65d3ae8"
+  },
+  {
+   "start": "abc",
+   "benchmark": "log2",
+   "file": "abc/log2.blif",
+   "sha256": "759f0c20da0df013a9fe5e8f8c5b8bdf445a2e5bf334cc8e1eeb4cf385394c3c",
+   "luts": 8055,
+   "depth": 69,
+   "origin": "ABC strash; dc2; if -K 6 on the original EPFL netlist, then normalized",
+   "upstream_file_sha256": "759f0c20da0df013a9fe5e8f8c5b8bdf445a2e5bf334cc8e1eeb4cf385394c3c"
+  },
+  {
+   "start": "abc",
+   "benchmark": "max",
+   "file": "abc/max.blif",
+   "sha256": "ba3ea91bf63dfc990e25c807dd9cd74fd4f298bf3748a9d2501da3dfc2893ca1",
+   "luts": 795,
+   "depth": 41,
+   "origin": "ABC strash; dc2; if -K 6 on the original EPFL netlist, then normalized",
+   "upstream_file_sha256": "103dd4d2533ce2ae560e66e10eee6da7f6aed7f18765b690e0d5ceb734b37967"
+  },
+  {
+   "start": "abc",
+   "benchmark": "mem_ctrl",
+   "file": "abc/mem_ctrl.blif",
+   "sha256": "ab6c5db9585bd94f7027a9f2f271b532d684f32c454b4a94872c920a843b6bfb",
+   "luts": 11232,
+   "depth": 23,
+   "origin": "ABC strash; dc2; if -K 6 on the original EPFL netlist, then normalized",
+   "upstream_file_sha256": "d131da36c7e43409fb80f30e519add8d79306f4bba7a934a460d8d07012f6676"
+  },
+  {
+   "start": "abc",
+   "benchmark": "multiplier",
+   "file": "abc/multiplier.blif",
+   "sha256": "6a108b066b3f96715afa6af30bb0922f9b6287b30d6fa6399703cbb57b5c3e87",
+   "luts": 5849,
+   "depth": 53,
+   "origin": "ABC strash; dc2; if -K 6 on the original EPFL netlist, then normalized",
+   "upstream_file_sha256": "6a108b066b3f96715afa6af30bb0922f9b6287b30d6fa6399703cbb57b5c3e87"
+  },
+  {
+   "start": "abc",
+   "benchmark": "priority",
+   "file": "abc/priority.blif",
+   "sha256": "8c26e0e31725edded84b82ef8c440823bece0e18ad6f586a80de067272bd1eb0",
+   "luts": 185,
+   "depth": 28,
+   "origin": "ABC strash; dc2; if -K 6 on the original EPFL netlist, then normalized",
+   "upstream_file_sha256": "8c26e0e31725edded84b82ef8c440823bece0e18ad6f586a80de067272bd1eb0"
+  },
+  {
+   "start": "abc",
+   "benchmark": "router",
+   "file": "abc/router.blif",
+   "sha256": "44d80b775e56adc4158625954c439dc76ee528c36cb8a81b0628c1a297294fbf",
+   "luts": 66,
+   "depth": 6,
+   "origin": "ABC strash; dc2; if -K 6 on the original EPFL netlist, then normalized",
+   "upstream_file_sha256": "44d80b775e56adc4158625954c439dc76ee528c36cb8a81b0628c1a297294fbf"
+  },
+  {
+   "start": "abc",
+   "benchmark": "sin",
+   "file": "abc/sin.blif",
+   "sha256": "aa14d044d60d1ece4b60f70899f363eaa5893b3f4061086a593a53819b5cfecc",
+   "luts": 1488,
+   "depth": 37,
+   "origin": "ABC strash; dc2; if -K 6 on the original EPFL netlist, then normalized",
+   "upstream_file_sha256": "aa14d044d60d1ece4b60f70899f363eaa5893b3f4061086a593a53819b5cfecc"
+  },
+  {
+   "start": "abc",
+   "benchmark": "sqrt",
+   "file": "abc/sqrt.blif",
+   "sha256": "81b3edcc6de6f3602ca5ffdb48ce6ac67765893cbd0cea6e8b31ed369ac1f250",
+   "luts": 3201,
+   "depth": 1025,
+   "origin": "ABC strash; dc2; if -K 6 on the original EPFL netlist, then normalized",
+   "upstream_file_sha256": "81b3edcc6de6f3602ca5ffdb48ce6ac67765893cbd0cea6e8b31ed369ac1f250"
+  },
+  {
+   "start": "abc",
+   "benchmark": "square",
+   "file": "abc/square.blif",
+   "sha256": "ef7bbafe8b3196fc38fe9bf323eaf9d824f60c921e2ebca588b77f617eac95d1",
+   "luts": 3927,
+   "depth": 50,
+   "origin": "ABC strash; dc2; if -K 6 on the original EPFL netlist, then normalized",
+   "upstream_file_sha256": "ef7bbafe8b3196fc38fe9bf323eaf9d824f60c921e2ebca588b77f617eac95d1"
+  },
+  {
+   "start": "abc",
+   "benchmark": "voter",
+   "file": "abc/voter.blif",
+   "sha256": "2480f23e01c351fd0bdab7b301e9fbfba8ff888e7b0f769e97b58aad1f0ac122",
+   "luts": 1570,
+   "depth": 12,
+   "origin": "ABC strash; dc2; if -K 6 on the original EPFL netlist, then normalized",
+   "upstream_file_sha256": "fdfc260dd9f528ffeb6e83aa94e0c1bfa2f286a606c5501e34f4377828e20342"
+  },
+  {
+   "start": "best2023",
+   "benchmark": "adder",
+   "file": "best2023/adder.blif",
+   "sha256": "bf603b15f1ecd8b497bab6de7fd371ebaa7603f5b190e3b31cae8965383e43e3",
+   "luts": 129,
+   "depth": 126,
+   "origin": "EPFL best results, best_results/size/adder_size_2022.blif, normalized",
+   "upstream_file_sha256": "179ae1b3d46f27525d09ddfd4f8ae7fe00f8ab4c24b00905f4841131efd6a597"
+  },
+  {
+   "start": "best2023",
+   "benchmark": "arbiter",
+   "file": "best2023/arbiter.blif",
+   "sha256": "ed0d2b459f54255f318d533d4c84360e93382c47fa36b2c3c83b16996bcca3d5",
+   "luts": 268,
+   "depth": 70,
+   "origin": "EPFL best results, best_results/size/arbiter_size_2023.blif, normalized",
+   "upstream_file_sha256": "c2c1d15e99c22179552c75ce2acbf5af2cce8cfcc2304cf5a3cd5dc4d7561373"
+  },
+  {
+   "start": "best2023",
+   "benchmark": "bar",
+   "file": "best2023/bar.blif",
+   "sha256": "01d364fc563c792065b8e38d1bb30241f49d8333a7f4ff548b0fda8d7ea24fd6",
+   "luts": 512,
+   "depth": 4,
+   "origin": "EPFL best results, best_results/size/bar_size_2015.blif, normalized",
+   "upstream_file_sha256": "8705df2b1c903c9f1ef510268298bb19798d3f7e98bdc39c48035c7fa318bd8e"
+  },
+  {
+   "start": "best2023",
+   "benchmark": "div",
+   "file": "best2023/div.blif",
+   "sha256": "fbafa399c7a84af84278e66e8ca42c251b31d33ff1a84f1f2c948243ac9ff149",
+   "luts": 3090,
+   "depth": 1100,
+   "origin": "EPFL best results, best_results/size/div_size_2023.blif, normalized",
+   "upstream_file_sha256": "e66014038cb4061671df827b91a0550a1e7916dbd98f0ad8a4f0b0ad4d8521e9"
+  },
+  {
+   "start": "best2023",
+   "benchmark": "hyp",
+   "file": "best2023/hyp.blif",
+   "sha256": "18c1e80e08d997f4d08a7b96641c4192db3c409970093147b73ee8b9b209c9b3",
+   "luts": 36836,
+   "depth": 4384,
+   "origin": "EPFL best results, best_results/size/hyp_size_2023.blif, normalized",
+   "upstream_file_sha256": "f65b7c6559a304654814cf6e6bc1d073cb8e44daa0fb2be4fc0db2402898870b"
+  },
+  {
+   "start": "best2023",
+   "benchmark": "i2c",
+   "file": "best2023/i2c.blif",
+   "sha256": "510ab24317dcc3ffa5b0d7e2b555fac4ccb779459b5ee868641acf55678a5093",
+   "luts": 177,
+   "depth": 9,
+   "origin": "EPFL best results, best_results/size/i2c_size_2023.blif, normalized",
+   "upstream_file_sha256": "1ed9ae8ddffbb7f1462ec5bc2faa517db8acc7a8b11f1320efce65f036aab718"
+  },
+  {
+   "start": "best2023",
+   "benchmark": "log2",
+   "file": "best2023/log2.blif",
+   "sha256": "2c4081c5a898d7416a30cb2ffbb3e095cc4c4131eefeb041be5b8e13b282f92e",
+   "luts": 6076,
+   "depth": 243,
+   "origin": "EPFL best results, best_results/size/log2_size_2023.blif, normalized",
+   "upstream_file_sha256": "c2f39c788728138d00a1543bcd231e7207bb70f38d4c0cfc243faed2dc42e556"
+  },
+  {
+   "start": "best2023",
+   "benchmark": "max",
+   "file": "best2023/max.blif",
+   "sha256": "c0032b0e66885bf6ccc9da1c644abfa132efe05d786dda8aabac16f103e96d96",
+   "luts": 511,
+   "depth": 135,
+   "origin": "EPFL best results, best_results/size/max_size_2023.blif, normalized",
+   "upstream_file_sha256": "82de28013973ea4ed5051e7d7f029a7ced8516e9b969538f47d38b070cd15e3f"
+  },
+  {
+   "start": "best2023",
+   "benchmark": "mem_ctrl",
+   "file": "best2023/mem_ctrl.blif",
+   "sha256": "b6350ac981f2578d03c4b72ccab616846f28765da1cae2601351a28f9207ec67",
+   "luts": 1747,
+   "depth": 14,
+   "origin": "EPFL best results, best_results/size/mem_ctrl_size_2023.blif, normalized",
+   "upstream_file_sha256": "8bdfefbbfb01e017df5c3010509adce9076d3b20177a01349668cc24b3ed545f"
+  },
+  {
+   "start": "best2023",
+   "benchmark": "multiplier",
+   "file": "best2023/multiplier.blif",
+   "sha256": "2a0f0b15172fa3b640ab4141446035c16d79b4c68d8d2d618597215543031dae",
+   "luts": 4330,
+   "depth": 178,
+   "origin": "EPFL best results, best_results/size/multiplier_size_2023.blif, normalized",
+   "upstream_file_sha256": "974ad59c44dc518f13026b398e1c68eac2cf6ddb4534b24d7a5a0364d0fc4ce1"
+  },
+  {
+   "start": "best2023",
+   "benchmark": "priority",
+   "file": "best2023/priority.blif",
+   "sha256": "a7f068e6663fe48143f04456bb644ce3f19b876f679e6c390917d98e6e9d19c2",
+   "luts": 93,
+   "depth": 30,
+   "origin": "EPFL best results, best_results/size/priority_size_2023.blif, normalized",
+   "upstream_file_sha256": "7a155fcfda9dc9ca9a41b1c9ea8f18175bddecb0709bea0c283825e05c812479"
+  },
+  {
+   "start": "best2023",
+   "benchmark": "router",
+   "file": "best2023/router.blif",
+   "sha256": "18e1512771893f086bb605f0e2b1ab2e0b7c2c056c110217b9d20a4550ecef3a",
+   "luts": 19,
+   "depth": 5,
+   "origin": "EPFL best results, best_results/size/router_size_2022.blif, normalized",
+   "upstream_file_sha256": "0696fa9a9dc58ec1d855487f39861ba590b0e614e465a0a657b710f69dc7ded9"
+  },
+  {
+   "start": "best2023",
+   "benchmark": "sin",
+   "file": "best2023/sin.blif",
+   "sha256": "7e20c08f637da2fe0998b7f6d564cdc524a2bebef15febf1b0e6161a6353eb39",
+   "luts": 1053,
+   "depth": 86,
+   "origin": "EPFL best results, best_results/size/sin_size_2023.blif, normalized",
+   "upstream_file_sha256": "106e81b650707fc3d84c8f0b4015877d413723d55f7a20fb710f2f99b59fe8c8"
+  },
+  {
+   "start": "best2023",
+   "benchmark": "sqrt",
+   "file": "best2023/sqrt.blif",
+   "sha256": "4ba5e90cf0e84e5ff18c3cfcc018e8127e7a32bdf7a764520bfcf8dbadc451a1",
+   "luts": 2983,
+   "depth": 1382,
+   "origin": "EPFL best results, best_results/size/sqrt_size_2023.blif, normalized",
+   "upstream_file_sha256": "cd980695ed511ca95edc6ca9f3b7f8b55e086baaff36efe8d7a9971a2673a71f"
+  },
+  {
+   "start": "best2023",
+   "benchmark": "square",
+   "file": "best2023/square.blif",
+   "sha256": "d23e5f26f3526fb5a0107506331c874d793c679cbcea9e076ccd5c15df26dd65",
+   "luts": 2959,
+   "depth": 170,
+   "origin": "EPFL best results, best_results/size/square_size_2023.blif, normalized",
+   "upstream_file_sha256": "4681bcbd39b2cd373b7b0ec2c0505adf0ef676502f878420f5ef9cebec32bef0"
+  },
+  {
+   "start": "best2023",
+   "benchmark": "voter",
+   "file": "best2023/voter.blif",
+   "sha256": "6e27e5d79fdfb236996973d1faa9ed9a887aecd6b443de7d08ba5852d97333d6",
+   "luts": 1180,
+   "depth": 28,
+   "origin": "EPFL best results, best_results/size/voter_size_2023.blif, normalized",
+   "upstream_file_sha256": "096670e1829923fa24f2482cd3cd7f55836c739b3ab49108e26e4c940270819e"
+  },
+  {
+   "start": "best2025",
+   "benchmark": "adder",
+   "file": "best2025/adder.blif",
+   "sha256": "bf603b15f1ecd8b497bab6de7fd371ebaa7603f5b190e3b31cae8965383e43e3",
+   "luts": 129,
+   "depth": 126,
+   "origin": "EPFL best results, best_results/size/adder_size_2022.blif, normalized",
+   "upstream_file_sha256": "179ae1b3d46f27525d09ddfd4f8ae7fe00f8ab4c24b00905f4841131efd6a597"
+  },
+  {
+   "start": "best2025",
+   "benchmark": "arbiter",
+   "file": "best2025/arbiter.blif",
+   "sha256": "55ddd0cc6ab3061e56a04ce14773f0715f0af701c6e45905719daf9238e990dd",
+   "luts": 261,
+   "depth": 93,
+   "origin": "EPFL best results, best_results/size/arbiter_size_2024.blif, normalized",
+   "upstream_file_sha256": "7f2a1811527d550e88d0a5df578e80eef81c222c294e11ea6b5096a78c86ddfb"
+  },
+  {
+   "start": "best2025",
+   "benchmark": "bar",
+   "file": "best2025/bar.blif",
+   "sha256": "01d364fc563c792065b8e38d1bb30241f49d8333a7f4ff548b0fda8d7ea24fd6",
+   "luts": 512,
+   "depth": 4,
+   "origin": "EPFL best results, best_results/size/bar_size_2015.blif, normalized",
+   "upstream_file_sha256": "8705df2b1c903c9f1ef510268298bb19798d3f7e98bdc39c48035c7fa318bd8e"
+  },
+  {
+   "start": "best2025",
+   "benchmark": "div",
+   "file": "best2025/div.blif",
+   "sha256": "d9729d3f3a4bbcfc121af539c5e16533b81043096a5d5504ed1aab3c56a143bf",
+   "luts": 3085,
+   "depth": 1100,
+   "origin": "EPFL best results, best_results/size/div_size_2024.blif, normalized",
+   "upstream_file_sha256": "18a92ec3a1d77914526975413120f59d1dc255ad0818c8d9c6243bea228e1b2d"
+  },
+  {
+   "start": "best2025",
+   "benchmark": "hyp",
+   "file": "best2025/hyp.blif",
+   "sha256": "b3c26373b1c8421d6673d7de54cc0509bc8cf47da3f24032d87315aa10278629",
+   "luts": 36505,
+   "depth": 4573,
+   "origin": "EPFL best results, best_results/size/hyp_size_2025.blif, normalized",
+   "upstream_file_sha256": "c9eacc2ee45765a5b918ea56e0bfb9997eaa360a2544aa0afe3dfb7f08652bf1"
+  },
+  {
+   "start": "best2025",
+   "benchmark": "i2c",
+   "file": "best2025/i2c.blif",
+   "sha256": "7d95d32c751434356f035c49c5551a5e9f6611f712633a9f9c0e9a5c3692c86e",
+   "luts": 175,
+   "depth": 7,
+   "origin": "EPFL best results, best_results/size/i2c_size_2024.blif, normalized",
+   "upstream_file_sha256": "9cd9713ab3756689d8095c7385dfa5fcab324864e89c119f3c276b6b8d108a91"
+  },
+  {
+   "start": "best2025",
+   "benchmark": "log2",
+   "file": "best2025/log2.blif",
+   "sha256": "8620ec0617f24fe2b9410bffc81d2668793bc617d45240ea10672ad9a58f9643",
+   "luts": 6012,
+   "depth": 257,
+   "origin": "EPFL best results, best_results/size/log2_size_2024.blif, normalized",
+   "upstream_file_sha256": "0303d049542a0b3c485f9df042171f4afabe7203ec7820cee03065158b0a5694"
+  },
+  {
+   "start": "best2025",
+   "benchmark": "max",
+   "file": "best2025/max.blif",
+   "sha256": "b05095a56d64b80bb83aad2aff4accf38f5144d21954b31ed1c15fbc49b12307",
+   "luts": 511,
+   "depth": 134,
+   "origin": "EPFL best results, best_results/size/max_size_2024.blif, normalized",
+   "upstream_file_sha256": "7ee1c1139ce5172557ab240e65b436f83c6a5d4dc327e489a5212b53f616c29c"
+  },
+  {
+   "start": "best2025",
+   "benchmark": "mem_ctrl",
+   "file": "best2025/mem_ctrl.blif",
+   "sha256": "60ab33b6b0fba54286d7ab996ef616853400c0a87ed2b3e899d4fc1ffb9f3bf9",
+   "luts": 1733,
+   "depth": 14,
+   "origin": "EPFL best results, best_results/size/mem_ctrl_size_2024.blif, normalized",
+   "upstream_file_sha256": "76b83056dc0b72970f5db2027c2d2f5d83887a4c504e2a67b3228534db0e2c34"
+  },
+  {
+   "start": "best2025",
+   "benchmark": "multiplier",
+   "file": "best2025/multiplier.blif",
+   "sha256": "7006228f66634ead042f892562a86abca484e4515721207ae074ebbd14b80919",
+   "luts": 4314,
+   "depth": 208,
+   "origin": "EPFL best results, best_results/size/multiplier_size_2024.blif, normalized",
+   "upstream_file_sha256": "3770614226a17477ed9d6c4753b60e18078eda0d2f4ccd4727b099f0f9f85693"
+  },
+  {
+   "start": "best2025",
+   "benchmark": "priority",
+   "file": "best2025/priority.blif",
+   "sha256": "1e121c7dd571f9b8032d517975dec6f2f1376d5364d463c7db0ab3b1c6a40689",
+   "luts": 92,
+   "depth": 30,
+   "origin": "EPFL best results, best_results/size/priority_size_2024.blif, normalized",
+   "upstream_file_sha256": "b169032ca08cbd23a4441e0f8924a452b11af5119c6c5ba90e30e069c2d65797"
+  },
+  {
+   "start": "best2025",
+   "benchmark": "router",
+   "file": "best2025/router.blif",
+   "sha256": "1511600d8a2fa10307041d020cb0f7382e8123f43da9b18f9b024fc986438947",
+   "luts": 18,
+   "depth": 9,
+   "origin": "EPFL best results, best_results/size/router_size_2024.blif, normalized",
+   "upstream_file_sha256": "d68cfbfb20cf5e91b99dd6f971475738cedc7f719bba540053e54e83c6393ca9"
+  },
+  {
+   "start": "best2025",
+   "benchmark": "sin",
+   "file": "best2025/sin.blif",
+   "sha256": "72a4cdcc3bf769684b669e725be7a4337868e2a29b7dc662dab0e3d5c5ab6530",
+   "luts": 1020,
+   "depth": 107,
+   "origin": "EPFL best results, best_results/size/sin_size_2025.blif, normalized",
+   "upstream_file_sha256": "eaad73912cebab4a132ffed45ec5f19d75d6afb20cbb78ccae27513b3bc036bd"
+  },
+  {
+   "start": "best2025",
+   "benchmark": "sqrt",
+   "file": "best2025/sqrt.blif",
+   "sha256": "dc6c7500fdd31c4921de554583704e7f488da1846c373b90d453bc69730f2352",
+   "luts": 2966,
+   "depth": 1185,
+   "origin": "EPFL best results, best_results/size/sqrt_size_2024.blif, normalized",
+   "upstream_file_sha256": "8a35c278238eaf03b7ca3838fe3fc0cc5ca5ba6863c470a707f9faa4dfde449c"
+  },
+  {
+   "start": "best2025",
+   "benchmark": "square",
+   "file": "best2025/square.blif",
+   "sha256": "326b23ddce4793a4c7549a960670690c6f54bbc74884c4dd350b8ba9c5ba5fc0",
+   "luts": 2935,
+   "depth": 200,
+   "origin": "EPFL best results, best_results/size/square_size_2024.blif, normalized",
+   "upstream_file_sha256": "c16113e4db84ffe9e2f45acb0c94299e05f7192a1424564d2601c8cf637f8463"
+  },
+  {
+   "start": "best2025",
+   "benchmark": "voter",
+   "file": "best2025/voter.blif",
+   "sha256": "00ec95125d09562ffd11aaf8f82f8a073349047148968c808c4bfd63dfc01f7c",
+   "luts": 1165,
+   "depth": 27,
+   "origin": "EPFL best results, best_results/size/voter_size_2025.blif, normalized",
+   "upstream_file_sha256": "00417fd5f76e0f5f575ad8c65095c4e6baca51439fcc11e588631ca9b84457f9"
+  },
+  {
+   "start": "best2026",
+   "benchmark": "adder",
+   "file": "best2026/adder.blif",
+   "sha256": "bf603b15f1ecd8b497bab6de7fd371ebaa7603f5b190e3b31cae8965383e43e3",
+   "luts": 129,
+   "depth": 126,
+   "origin": "EPFL best results, best_results/size/adder_size_2022.blif, normalized",
+   "upstream_file_sha256": "3e4480d0f79a6701cc64fdccc0da12f46d271a64738e4b3f7ef9765dd2869e9f"
+  },
+  {
+   "start": "best2026",
+   "benchmark": "arbiter",
+   "file": "best2026/arbiter.blif",
+   "sha256": "46923c84a8a762736c9be1b35de8ffdb747730fe0c3b3d51f502382f7e71d998",
+   "luts": 259,
+   "depth": 93,
+   "origin": "EPFL best results, best_results/size/arbiter_size_2026.blif, normalized",
+   "upstream_file_sha256": "8a085ac16ff18f5a15ea7ea600bc7a637f72df205c766ad795b2e71a1886323c"
+  },
+  {
+   "start": "best2026",
+   "benchmark": "bar",
+   "file": "best2026/bar.blif",
+   "sha256": "01d364fc563c792065b8e38d1bb30241f49d8333a7f4ff548b0fda8d7ea24fd6",
+   "luts": 512,
+   "depth": 4,
+   "origin": "EPFL best-known size result (2026 download), normalized",
+   "upstream_file_sha256": "01d364fc563c792065b8e38d1bb30241f49d8333a7f4ff548b0fda8d7ea24fd6"
+  },
+  {
+   "start": "best2026",
+   "benchmark": "div",
+   "file": "best2026/div.blif",
+   "sha256": "b04ff3577cb3527fde00878848542f8bd547d10027c1e2f1adaf956bedb5e129",
+   "luts": 3082,
+   "depth": 1419,
+   "origin": "EPFL best-known size result (2026 download), normalized",
+   "upstream_file_sha256": "b04ff3577cb3527fde00878848542f8bd547d10027c1e2f1adaf956bedb5e129"
+  },
+  {
+   "start": "best2026",
+   "benchmark": "hyp",
+   "file": "best2026/hyp.blif",
+   "sha256": "ee1966c07ec05bc27c9d085c7700a7bf7983b1a499b3acca9eafd820a8a2891c",
+   "luts": 36451,
+   "depth": 4832,
+   "origin": "EPFL best-known size result (2026 download), normalized",
+   "upstream_file_sha256": "ee1966c07ec05bc27c9d085c7700a7bf7983b1a499b3acca9eafd820a8a2891c"
+  },
+  {
+   "start": "best2026",
+   "benchmark": "i2c",
+   "file": "best2026/i2c.blif",
+   "sha256": "9561d47b9ee2348134c6125385996dedb04cd30802267040cc08f88e4206e6ce",
+   "luts": 173,
+   "depth": 8,
+   "origin": "EPFL best-known size result (2026 download), normalized",
+   "upstream_file_sha256": "9561d47b9ee2348134c6125385996dedb04cd30802267040cc08f88e4206e6ce"
+  },
+  {
+   "start": "best2026",
+   "benchmark": "log2",
+   "file": "best2026/log2.blif",
+   "sha256": "2c7550b54737f690a3dc4ffea0bde1b03fa5845f5c49caf99be0402bf859f5d5",
+   "luts": 5986,
+   "depth": 262,
+   "origin": "EPFL best-known size result (2026 download), normalized",
+   "upstream_file_sha256": "2c7550b54737f690a3dc4ffea0bde1b03fa5845f5c49caf99be0402bf859f5d5"
+  },
+  {
+   "start": "best2026",
+   "benchmark": "max",
+   "file": "best2026/max.blif",
+   "sha256": "b05095a56d64b80bb83aad2aff4accf38f5144d21954b31ed1c15fbc49b12307",
+   "luts": 511,
+   "depth": 134,
+   "origin": "EPFL best results, best_results/size/max_size_2024.blif, normalized",
+   "upstream_file_sha256": "de43ee38c53cd565e829c65aee44c3998606448a147dbb1a1b9d6416b01b96a5"
+  },
+  {
+   "start": "best2026",
+   "benchmark": "mem_ctrl",
+   "file": "best2026/mem_ctrl.blif",
+   "sha256": "273d7286d8e1aaa8668dce92d588410c73a2ddca09cca908ba0b2b8f5c787094",
+   "luts": 1708,
+   "depth": 27,
+   "origin": "EPFL best results, best_results/size/mem_ctrl_size_2026.blif, normalized",
+   "upstream_file_sha256": "fca7e599c703b43dbb039be7c9582218ba3a1755e383f20a19f3c43d9a0baa48"
+  },
+  {
+   "start": "best2026",
+   "benchmark": "multiplier",
+   "file": "best2026/multiplier.blif",
+   "sha256": "70322b89d46d75df9c333a434e3ae5b09b5301531e9c54a4ea43dee458c5f7e1",
+   "luts": 4282,
+   "depth": 176,
+   "origin": "EPFL best-known size result (2026 download), normalized",
+   "upstream_file_sha256": "70322b89d46d75df9c333a434e3ae5b09b5301531e9c54a4ea43dee458c5f7e1"
+  },
+  {
+   "start": "best2026",
+   "benchmark": "priority",
+   "file": "best2026/priority.blif",
+   "sha256": "2a4d571d0d418063cf7938b759e440f9a778b786f26610ef8945e418d13bc7d8",
+   "luts": 86,
+   "depth": 40,
+   "origin": "EPFL best-known size result (2026 download), normalized",
+   "upstream_file_sha256": "2a4d571d0d418063cf7938b759e440f9a778b786f26610ef8945e418d13bc7d8"
+  },
+  {
+   "start": "best2026",
+   "benchmark": "router",
+   "file": "best2026/router.blif",
+   "sha256": "cf744eb6d17f043b3ff3a514d74f33853c8b712cad8936b63c88f4ed8ff8b267",
+   "luts": 18,
+   "depth": 8,
+   "origin": "EPFL best-known size result (2026 download), normalized",
+   "upstream_file_sha256": "cf744eb6d17f043b3ff3a514d74f33853c8b712cad8936b63c88f4ed8ff8b267"
+  },
+  {
+   "start": "best2026",
+   "benchmark": "sin",
+   "file": "best2026/sin.blif",
+   "sha256": "0bd4a27f94f56097a6919125dcbf17642604cc63a852e07e58807323f21b13bf",
+   "luts": 994,
+   "depth": 103,
+   "origin": "EPFL best-known size result (2026 download), normalized",
+   "upstream_file_sha256": "0bd4a27f94f56097a6919125dcbf17642604cc63a852e07e58807323f21b13bf"
+  },
+  {
+   "start": "best2026",
+   "benchmark": "sqrt",
+   "file": "best2026/sqrt.blif",
+   "sha256": "ec9f2b1b17ebf146730686046d62a6871fd6f47f240d0a5abc99d6710a8b9717",
+   "luts": 2958,
+   "depth": 1416,
+   "origin": "EPFL best-known size result (2026 download), normalized",
+   "upstream_file_sha256": "ec9f2b1b17ebf146730686046d62a6871fd6f47f240d0a5abc99d6710a8b9717"
+  },
+  {
+   "start": "best2026",
+   "benchmark": "square",
+   "file": "best2026/square.blif",
+   "sha256": "8301b1d1adec1e39a7ac7f5a99b1772d053296eada25efbbd4378ccf6f3e96b6",
+   "luts": 2894,
+   "depth": 177,
+   "origin": "EPFL best-known size result (2026 download), normalized",
+   "upstream_file_sha256": "8301b1d1adec1e39a7ac7f5a99b1772d053296eada25efbbd4378ccf6f3e96b6"
+  },
+  {
+   "start": "best2026",
+   "benchmark": "voter",
+   "file": "best2026/voter.blif",
+   "sha256": "97f27aadb565986c97246a39929d5685d44afa918f049d65c8b5f7285ba7bd1c",
+   "luts": 1145,
+   "depth": 30,
+   "origin": "EPFL best results, best_results/size/voter_size_2026.blif, normalized",
+   "upstream_file_sha256": "433580d8269bd47cbabb853a1df479d1beecb967089ad47a72e6384dc2ac834e"
+  }
+ ]
+}

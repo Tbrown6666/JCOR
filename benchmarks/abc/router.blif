@@ -1,0 +1,511 @@
+.model mffw_whole
+.inputs dest_x[0] dest_x[1] dest_x[2] dest_x[3] dest_x[4] dest_x[5] dest_x[6] dest_x[7] dest_x[8] dest_x[9] dest_x[10] dest_x[11] dest_x[12] dest_x[13] dest_x[14] dest_x[15] dest_x[16] dest_x[17] dest_x[18] dest_x[19] dest_x[20] dest_x[21] dest_x[22] dest_x[23] dest_x[24] dest_x[25] dest_x[26] dest_x[27] dest_x[28] dest_x[29] dest_y[0] dest_y[1] dest_y[2] dest_y[3] dest_y[4] dest_y[5] dest_y[6] dest_y[7] dest_y[8] dest_y[9] dest_y[10] dest_y[11] dest_y[12] dest_y[13] dest_y[14] dest_y[15] dest_y[16] dest_y[17] dest_y[18] dest_y[19] dest_y[20] dest_y[21] dest_y[22] dest_y[23] dest_y[24] dest_y[25] dest_y[26] dest_y[27] dest_y[28] dest_y[29]
+.outputs outport[0] outport[1] outport[2] outport[3] outport[4] outport[5] outport[6] outport[7] outport[8] outport[9] outport[10] outport[11] outport[12] outport[13] outport[14] outport[15] outport[16] outport[17] outport[18] outport[19] outport[20] outport[21] outport[22] outport[23] outport[24] outport[25] outport[26] outport[27] outport[28] outport[29]
+.names dest_x[10] dest_x[9] dest_x[11] dest_x[14] dest_x[13] dest_x[12] new_n97_
+000101 1
+000110 1
+000111 1
+001101 1
+001110 1
+001111 1
+010101 1
+010110 1
+010111 1
+011100 1
+011101 1
+011110 1
+011111 1
+100101 1
+100110 1
+100111 1
+101100 1
+101101 1
+101110 1
+101111 1
+110101 1
+110110 1
+110111 1
+111100 1
+111101 1
+111110 1
+111111 1
+.names dest_x[13] dest_x[16] dest_x[15] dest_x[14] dest_x[17] new_n101_
+00111 1
+.names dest_x[2] dest_x[8] dest_x[29] new_n102_
+111 1
+.names dest_x[0] dest_x[3] dest_x[6] dest_x[7] new_n103_
+1111 1
+.names dest_x[9] dest_x[10] dest_x[5] dest_x[1] dest_x[4] new_n104_
+00111 1
+.names dest_x[16] dest_x[15] dest_x[14] new_n117_
+011 1
+.names dest_x[10] dest_x[9] dest_x[13] dest_x[11] new_n118_
+0001 1
+0011 1
+0101 1
+1001 1
+1101 1
+.names dest_x[13] dest_x[10] dest_x[9] dest_x[8] dest_x[12] dest_x[1] new_n119_
+001000 1
+010000 1
+011000 1
+100000 1
+101000 1
+110000 1
+111000 1
+.names dest_x[3] dest_x[5] dest_x[7] dest_x[10] dest_x[9] new_n124_
+00001 1
+.names dest_y[10] dest_y[9] dest_y[11] dest_y[14] dest_y[13] dest_y[12] new_n130_
+000101 1
+000110 1
+000111 1
+001101 1
+001110 1
+001111 1
+010101 1
+010110 1
+010111 1
+011100 1
+011101 1
+011110 1
+011111 1
+100101 1
+100110 1
+100111 1
+101100 1
+101101 1
+101110 1
+101111 1
+110101 1
+110110 1
+110111 1
+111100 1
+111101 1
+111110 1
+111111 1
+.names dest_y[3] dest_y[4] dest_y[7] dest_y[10] dest_y[9] dest_y[11] new_n140_
+000011 1
+.names dest_y[1] dest_y[12] dest_y[13] dest_y[14] dest_y[15] new_n141_
+00011 1
+.names dest_y[9] dest_y[2] dest_y[3] dest_y[0] new_n153_
+0111 1
+.names dest_y[12] dest_y[4] dest_y[5] dest_y[6] dest_y[8] dest_y[1] new_n154_
+011111 1
+.names dest_y[13] dest_y[14] dest_y[29] new_n155_
+011 1
+.names outport[3]
+.names outport[4]
+.names outport[5]
+.names outport[6]
+.names outport[7]
+.names outport[8]
+.names outport[9]
+.names outport[10]
+.names outport[11]
+.names outport[12]
+.names outport[13]
+.names outport[14]
+.names outport[15]
+.names outport[16]
+.names outport[17]
+.names outport[18]
+.names outport[19]
+.names outport[20]
+.names outport[21]
+.names outport[22]
+.names outport[23]
+.names outport[24]
+.names outport[25]
+.names outport[26]
+.names outport[27]
+.names outport[28]
+.names outport[29]
+.names dest_x[15] new_n97_ dest_x[16] dest_x[18] dest_x[17] dest_x[19] new_n96_
+000101 1
+000111 1
+001011 1
+001101 1
+001111 1
+010101 1
+010111 1
+011011 1
+011101 1
+011111 1
+100101 1
+100111 1
+101011 1
+101101 1
+101111 1
+110011 1
+110101 1
+110111 1
+111011 1
+111101 1
+111111 1
+.names new_n97_ dest_x[15] dest_x[16] dest_x[17] dest_x[18] new_n99_
+00001 1
+00011 1
+00101 1
+00110 1
+01001 1
+01011 1
+01101 1
+01110 1
+10001 1
+10011 1
+10101 1
+10110 1
+11001 1
+11010 1
+11101 1
+11110 1
+.names dest_x[15] new_n97_ dest_x[16] dest_x[17] new_n107_
+0011 1
+0111 1
+1011 1
+1101 1
+1111 1
+.names new_n97_ dest_x[15] dest_x[16] dest_x[17] new_n123_
+0001 1
+0010 1
+0101 1
+0110 1
+1001 1
+1010 1
+1100 1
+1110 1
+.names dest_x[12] new_n102_ new_n103_ new_n104_ dest_x[11] new_n101_ new_n100_
+011111 1
+.names dest_x[2] dest_x[4] dest_x[6] new_n117_ new_n118_ new_n119_ new_n116_
+000111 1
+.names dest_y[15] new_n130_ dest_y[16] dest_y[18] dest_y[17] dest_y[19] new_n129_
+000101 1
+000111 1
+001011 1
+001101 1
+001111 1
+010101 1
+010111 1
+011011 1
+011101 1
+011111 1
+100101 1
+100111 1
+101011 1
+101101 1
+101111 1
+110011 1
+110101 1
+110111 1
+111011 1
+111101 1
+111111 1
+.names new_n130_ dest_y[15] new_n134_
+11 1
+.names new_n130_ dest_y[15] dest_y[17] dest_y[16] dest_y[18] dest_y[19] new_n138_
+000001 1
+000010 1
+000101 1
+000110 1
+001001 1
+001010 1
+001100 1
+001110 1
+010001 1
+010010 1
+010101 1
+010110 1
+011001 1
+011010 1
+011100 1
+011110 1
+100001 1
+100010 1
+100101 1
+100110 1
+101001 1
+101010 1
+101100 1
+101110 1
+110001 1
+110010 1
+110101 1
+110110 1
+111000 1
+111010 1
+111100 1
+111110 1
+.names dest_y[15] new_n130_ dest_y[16] new_n150_
+000 1
+010 1
+100 1
+.names dest_y[2] dest_y[6] dest_y[8] new_n141_ new_n140_ new_n139_
+00011 1
+.names dest_y[15] new_n130_ dest_y[10] dest_y[7] dest_y[11] new_n153_ new_n152_
+010111 1
+100111 1
+110111 1
+.names dest_x[20] new_n96_ dest_x[21] dest_x[22] new_n95_
+0000 1
+0100 1
+1000 1
+.names new_n96_ dest_x[20] dest_x[22] dest_x[21] dest_x[23] new_n106_
+00011 1
+00101 1
+00111 1
+01011 1
+01101 1
+01111 1
+10011 1
+10101 1
+10111 1
+11001 1
+11011 1
+11101 1
+11111 1
+.names new_n96_ dest_x[20] dest_x[22] dest_x[21] dest_x[23] dest_x[24] new_n109_
+000111 1
+001011 1
+001111 1
+010111 1
+011011 1
+011111 1
+100111 1
+101011 1
+101111 1
+110011 1
+110111 1
+111011 1
+111111 1
+.names new_n96_ dest_x[20] dest_x[21] new_n110_
+001 1
+011 1
+101 1
+110 1
+.names new_n96_ dest_x[20] new_n121_
+01 1
+10 1
+.names new_n96_ dest_x[20] dest_x[21] dest_x[22] new_n123_ dest_x[23] new_n122_
+000000 1
+000101 1
+001001 1
+001101 1
+010000 1
+010101 1
+011001 1
+011101 1
+100000 1
+100101 1
+101001 1
+101101 1
+110001 1
+110101 1
+111001 1
+111101 1
+.names new_n96_ dest_x[20] dest_x[21] new_n99_ dest_x[22] new_n100_ new_n98_
+000001 1
+001011 1
+010001 1
+011011 1
+100001 1
+101011 1
+110011 1
+111011 1
+.names new_n96_ dest_x[20] dest_x[22] dest_x[21] new_n116_ new_n115_
+00011 1
+01011 1
+10011 1
+11001 1
+.names new_n129_ dest_y[20] dest_y[22] dest_y[21] dest_y[23] dest_y[24] new_n128_
+000111 1
+001011 1
+001111 1
+010111 1
+011011 1
+011111 1
+100111 1
+101011 1
+101111 1
+110011 1
+110111 1
+111011 1
+111111 1
+.names dest_y[21] dest_y[22] dest_y[5] new_n129_ dest_y[20] dest_y[23] new_n132_
+000000 1
+000111 1
+010001 1
+010111 1
+100001 1
+100111 1
+110001 1
+110111 1
+.names new_n129_ dest_y[20] dest_y[21] dest_y[22] new_n133_
+0001 1
+0010 1
+0101 1
+0110 1
+1001 1
+1010 1
+1100 1
+1110 1
+.names new_n129_ dest_y[20] dest_y[22] dest_y[21] dest_y[23] new_n136_
+00011 1
+00101 1
+00111 1
+01011 1
+01101 1
+01111 1
+10011 1
+10101 1
+10111 1
+11001 1
+11011 1
+11101 1
+11111 1
+.names new_n129_ dest_y[20] new_n148_
+11 1
+.names dest_y[19] new_n150_ dest_y[17] dest_y[20] dest_y[18] new_n149_
+00010 1
+00111 1
+01010 1
+01110 1
+10010 1
+10101 1
+11010 1
+11110 1
+.names new_n129_ dest_y[20] new_n138_ dest_y[21] new_n139_ new_n137_
+00011 1
+01011 1
+10011 1
+11001 1
+.names new_n150_ new_n138_ new_n152_ new_n154_ new_n155_ dest_y[17] new_n151_
+111111 1
+.names new_n107_ dest_x[18] new_n106_ dest_x[24] dest_x[19] dest_x[20] new_n105_
+000111 1
+001011 1
+010101 1
+011001 1
+100101 1
+101001 1
+110101 1
+111001 1
+.names dest_x[25] new_n109_ dest_x[26] dest_x[27] dest_x[28] dest_x[29] new_n111_
+001111 1
+011111 1
+101111 1
+110111 1
+111111 1
+.names dest_x[25] new_n109_ dest_x[26] new_n113_
+000 1
+010 1
+100 1
+.names new_n109_ dest_x[25] dest_x[26] new_n110_ dest_x[27] dest_x[28] new_n108_
+000011 1
+001001 1
+010011 1
+011001 1
+100011 1
+101001 1
+110001 1
+111001 1
+.names new_n121_ new_n109_ dest_x[25] dest_x[26] new_n122_ new_n124_ new_n120_
+000111 1
+011011 1
+.names dest_x[26] dest_x[23] new_n95_ dest_x[25] new_n98_ new_n94_
+00011 1
+01111 1
+.names new_n106_ dest_x[24] new_n107_ dest_x[18] dest_x[19] new_n115_ new_n114_
+000111 1
+001011 1
+110111 1
+111011 1
+.names dest_y[25] new_n128_ dest_y[26] new_n127_
+000 1
+010 1
+100 1
+.names dest_y[25] new_n128_ dest_y[26] dest_y[27] dest_y[28] dest_y[29] new_n143_
+001111 1
+011111 1
+101111 1
+110111 1
+111111 1
+.names new_n128_ dest_y[25] new_n145_
+11 1
+.names dest_y[18] new_n134_ dest_y[16] new_n133_ dest_y[17] new_n132_ new_n131_
+001111 1
+010111 1
+.names new_n136_ dest_y[24] dest_y[25] new_n146_
+011 1
+101 1
+.names new_n136_ dest_y[24] dest_y[25] dest_y[26] new_n137_ new_n135_
+00011 1
+11101 1
+.names new_n148_ dest_y[21] dest_y[22] dest_y[23] new_n151_ new_n149_ new_n147_
+000111 1
+111011 1
+.names new_n105_ new_n108_ new_n94_ new_n111_ new_n93_
+0000 1
+0010 1
+0100 1
+0110 1
+1000 1
+1010 1
+1100 1
+.names new_n120_ new_n114_ new_n113_ dest_x[27] dest_x[28] dest_x[29] new_n112_
+000111 1
+010111 1
+100111 1
+.names dest_y[0] dest_x[0] new_n143_ new_n142_
+011 1
+101 1
+111 1
+.names new_n143_ dest_x[0] new_n156_
+01 1
+.names new_n135_ new_n131_ new_n127_ dest_y[27] dest_y[28] dest_y[29] new_n126_
+000111 1
+010111 1
+100111 1
+.names new_n145_ dest_y[26] dest_y[27] new_n146_ new_n147_ dest_y[28] new_n144_
+001111 1
+110111 1
+.names new_n93_ new_n112_ outport[0]
+01 1
+10 1
+11 1
+.names new_n143_ dest_x[0] dest_y[0] new_n126_ new_n93_ new_n112_ outport[2]
+000100 1
+001100 1
+010100 1
+011100 1
+100100 1
+101100 1
+110100 1
+111000 1
+111100 1
+.names new_n126_ new_n142_ new_n144_ new_n156_ new_n93_ new_n112_ outport[1]
+000000 1
+000010 1
+000100 1
+000110 1
+001010 1
+001100 1
+001110 1
+010010 1
+010100 1
+010110 1
+011010 1
+011100 1
+011110 1
+100010 1
+100100 1
+100110 1
+101010 1
+101100 1
+101110 1
+110010 1
+110100 1
+110110 1
+111010 1
+111100 1
+111110 1
+.end

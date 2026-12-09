@@ -1,0 +1,3 @@
+# Python >= 3.11 on Linux; yosys-abc (Yosys) for the final CEC
+python-sat   # paper: 1.9.dev15
+numpy        # paper: 1.26.4
