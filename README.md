@@ -155,6 +155,38 @@ region and caps share the initial window inventory and its preparation time thro
   The ABC starts depend on the ABC version that produced them, which is why the
   files themselves are included.
 
+## Results of the paper
+
+`results/` holds the networks behind the reported LUT counts, so that they can be
+checked without running the search again:
+
+| File | Content | Paper |
+|---|---|---|
+| `results/cumulative/<benchmark>_<luts>.blif` | The 9 cumulative results below the 2026 best-known starts | Table 6 |
+| `results/h1800_endpoints.tar.xz` | Reported endpoints of the 150 H1800 runs that end below their start, as `h1800/<run>.blif`; the other 106 of the 256 runs keep their start (`benchmarks/`) | Tables 5, 7 and 10 |
+| `results/RESULTS.json` | For every H1800 run and cumulative result: start, configuration, seed, LUT count, depth, SHA-256, CEC verdicts and file | |
+| `results/SHA256SUMS` | SHA-256 of the files above | |
+
+The LUT counts are those of the paper: for *mem_ctrl*, stand-alone inverters driven
+by a PI that only drive a PO are not counted (`excluded_pi_not` in `RESULTS.json`).
+An H1800 endpoint is the best export of seeds 0-23; `cec_600s` is the verdict of its
+600 s CEC against the start, and `cec_7200s: PASS` marks the endpoints that passed
+only the extended 7200 s CEC (‡ in the paper). Each cumulative result comes from
+consecutive runs, each starting from the previous verified result; `chain` lists the
+SHA-256 of the network before and after every run. A result can be checked against
+its start directly with ABC:
+
+```bash
+yosys-abc -c "cec benchmarks/best2026/sin.blif results/cumulative/sin_986.blif"
+```
+
+For the largest circuits, the per-output partitioned check used for the paper
+(`main_code/cec_tool.py`) is faster:
+
+```bash
+python -c "import sys; sys.path.insert(0, 'main_code'); import cec_tool; print(cec_tool.check('benchmarks/best2026/hyp.blif', 'results/cumulative/hyp_36319.blif', 'output/cec_hyp', 3600, jobs=8)['status'])"
+```
+
 ## ctrl (Proposition 2, necessity of output reuse)
 
 ```bash
@@ -200,6 +232,7 @@ main_code/
   ablation.py        The four M6 variants of the ablation (--m6, JCOR_M6)
   jcor_kernel/       Frozen kernel (do not edit); KERNEL_MANIFEST.json lists its hashes
 benchmarks/          abc/, best2023/, best2025/, best2026/: 16 EPFL networks each
+results/             Networks of the paper's results (Tables 5, 6, 7 and 10), RESULTS.json
 tools/               check_install.py; ctrl/ for Proposition 2; run_m6_ablation.py for Table 9(b)
 output/              Created by the runs
 ```
